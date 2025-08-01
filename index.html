@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Board</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
+    <style type="text/tailwindcss">
+        @theme{
+         --color-purple: #2D1E6B
+        }
+    </style>
+    <style>
+
+        .btn-play>p{
+            transform: skew(13deg);
+        }
+        .buy-now{
+            clip-path: polygon(15% 0, 100% 0, 85% 100%, 0% 100%);
+            background: linear-gradient(35deg , #7547F7 , #EF75FA , #C800A9);
+        }
+    </style>
+</head>
+<body class="bg-purple">
+    <section class="md:bg-[url('image/Artboard.png')] overflow-hidden bg-cover bg-purple bg-blend-color-dodge h-screen">
+        <nav class="flex flex-col md:flex-row bg justify-between p-5 md:px-20">
+        <img class="w-40" src="image/logo.png" alt="">
+
+        <ul class="flex text-white gap-8">
+            <li>Product</li>
+            <li>Appa and Games</li>
+            <li>Features</li>
+            <li>Support</li>
+            <li>About</li>
+        </ul>
+
+        <i class="fa-solid text-white fa-bag-shopping"></i>
+
+    
+    </nav>
+    
+    <div class="text-white w-[100%] lg:w-[28%] md:w-[50%] h-[1000px] m-5 lg:m-20">
+        <h1 class="text-5xl m-5 md:text-6xl leading-relaxed md:leading-normal font-bold uppercase">Let your<br>mind<span class="absolute bg-[url('image/exp.png')] bg-clip-text text-transparent transform translate-x-2 bg-cover">explore</span><br>new world</h1>
+        <p class="text-lg mt-5 m-5 ">Playing electronic games, whether through consoles, computers, mobile phones or another medium altogether. Gaming is a nuanced term that suggests regular gameplay, possibly as a hobby.</p>
+
+        <div class="md:hidden">
+            <div class="flex justify-center">
+            <div class="bg-[url('image/Artboard.png')] bg-cover bg-purple bg-no-repeat bg-right bg-blend-color-dodge h-[600px]  lg:h-[600px] w-[120%]">
+
+            </div>
+        
+    </div>
+        </div>
+        <div class="w-full relative -translate-y-[-100px] ">
+            <div class="backdrop-blur-sm md:hidden blur-[1px] w-full max-h-20 bg-white/10 h-20 -rotate-4 flex gap-10 text-lg "></div>
+        <section class="md:hidden p-5 absolute z-[70] text-white -rotate-4 flex gap-10 uppercase text-2xl">
+        <div class="flex gap-4 items-center">
+            <img class="w-8" src="image/Star 1.png" alt="">
+            <h2 class="text-nowrap">Gaming Spaning</h2>
+        </div>
+        <div class="flex gap-4 items-center">
+            <img class="w-8" src="image/Star 1.png" alt="">
+            <h2 class="text-nowrap">Action-Packed</h2>
+        </div>
+        <div class="flex gap-4 items-center">
+            <img class="w-8" src="image/Star 1.png" alt="">
+            <h2 class="text-nowrap">Mind-Bending</h2>
+        </div>
+        <div class="flex gap-4 items-center">
+            <img class="w-8" src="image/Star 1.png" alt="">
+            <h2 class="text-nowrap">Collection Og Gaming</h2>
+        </div>
+        <div class="flex gap-4 items-center">
+            <img class="w-8" src="image/Star 1.png" alt="">
+            <h2 class="text-nowrap">Gaming</h2>
+        </div>
+        <div class="flex gap-4 items-center">
+            <img class="w-8" src="image/Star 1.png" alt="">
+            <h2 class="text-nowrap">Gaming</h2>
+        </div>
+        </section>
+        </div>
+        
+        <div class="flex mt-10 md:mt-5 justify-center md:justify-left gap-5">
+            <button class="relative">
+                <img class="w-[170px]" src="image/btn-bg.png" alt="">
+                <p class="absolute font-semibold uppercase top-1/2 left-1/2  text-white -translate-x-1/2 -translate-y-1/2">Buy Now</p></button>
+            <button class="relative">
+                <img class="w-[170px]" src="image/btn-play.png" alt="">
+                <p class="absolute bg-[url('image/btn-bg.png')] bg-cover bg-clip-text uppercase text-transparent font-bold top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">Play Now</p></button>
+        </div>
+
+        <div class="flex mt-10 gap-5 text-white">
+            <div class="text-center">
+                <h1 class="text-3xl font-semibold">300+</h1>
+                <p>Unique Style</p>
+            </div>
+            <div class="text-center">
+                <h1 class="text-3xl font-semibold">200+</h1>
+                <p>Project Finished</p>
+            </div>
+            <div class="text-center">
+                <h1 class="text-3xl font-semibold">500+</h1>
+                <p>Happy Customer</p>
+            </div>
+        </div>
+    </div>
+    </section>
+
+    <div class="w-32 h-32 bg-[#C800A9] rounded-full  absolute top-28 -left-[50px] blur-[100px]"></div>
+        
+        <div class="w-full relative overflow-hidden">
+            <div class="backdrop-blur-sm blur-[1px] w-full max-h-20 bg-white/10 h-20 -rotate-2 flex gap-10 text-lg -translate-y-2 "></div>
+        <section class="p-5 absolute  top-0 z-[50] text-white -rotate-2 flex gap-10 uppercase text-2xl">
+        <div class="flex gap-4 items-center">
+            <img class="w-8" src="image/Star 1.png" alt="">
+            <h2 class="text-nowrap">Gaming Spaning</h2>
+        </div>
+        <div class="flex gap-4 items-center">
+            <img class="w-8" src="image/Star 1.png" alt="">
+            <h2 class="text-nowrap">Action-Packed</h2>
+        </div>
+        <div class="flex gap-4 items-center">
+            <img class="w-8" src="image/Star 1.png" alt="">
+            <h2 class="text-nowrap">Mind-Bending</h2>
+        </div>
+        <div class="flex gap-4 items-center">
+            <img class="w-8" src="image/Star 1.png" alt="">
+            <h2 class="text-nowrap">Collection Og Gaming</h2>
+        </div>
+        <div class="flex gap-4 items-center">
+            <img class="w-8" src="image/Star 1.png" alt="">
+            <h2 class="text-nowrap">Gaming</h2>
+        </div>
+        <div class="flex gap-4 items-center">
+            <img class="w-8" src="image/Star 1.png" alt="">
+            <h2 class="text-nowrap">Gaming</h2>
+        </div>
+    </section>
+
+    </div>
+    <section class="text-center text-white mt-36 bg-purple">
+        <h1 class="text-5xl font-bold">Choose Your<br>Favorite Games</h1>
+        <p class="max-w-lg mx-auto mt-5">Offer sneak peeks and previews of upcoming games, including trailers, screenshots, and information about release.</p>
+
+        <div class="w-full overflow-hidden">
+            <div class="flex items-center justify-center gap-8">
+                <img class="mt-10 max-w-[250px] md:max-w-[300px]" src="image/games-1.png" alt="">
+                <img class="max-w-[400px] md:max-w-[500px]" src="image/games-2.png" alt="">
+                <img class="mt-10 max-w-[250px] md:max-w-[300px]" src="image/games-3.png" alt="">
+            </div>
+        </div>
+        <div class="flex mt-10 gap-5 justify-center">
+            <button class="relative">
+                <img class="w-[170px]" src="image/btn-bg.png" alt="">
+                <p class="absolute  text-white uppercase font-semibold top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">Buy Now</p></button>
+            <button class="relative">
+                <img class="w-[170px]" src="image/btn-play.png" alt="">
+                <p class="absolute bg-[url('image/btn-bg.png')] bg-cover bg-clip-text uppercase text-transparent font-bold top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">Play Now</p></button>
+        </div>
+    </section>
+    
+    
+    <div class="m-10 md:m-20 bg-white/10 rounded-2xl relative">
+        <section class="text-white h-[900px] md:h-auto justify-start flex md:justify-end w-full p-10">
+            <div class="w-[100%] md:w-[40%]">
+                <h1 class="text-6xl font-bold">Discover the Virtual Reality Gaming</h1>
+
+                <p class="my-5">A well-designed gaming header often incorporates elements such as game characters, iconic symbols, vibrant colors, and dynamic visuals to convey excitement, adventure, and the immersive nature of gaming.</p>
+                <button class="relative mt-5">
+                    <img class="md:w-[170px]" src="image/pn.png" alt="">
+                    <p class="absolute uppercase bg-[url('/image/btn-bg.png')] bg-size-[120%] bg-center bg-clip-text text-transparent font-bold top-1/2 left-1/2"></p>
+                </button>
+            </div>
+        </section>
+        <img class="absolute bottom-0 w-fit md:h-[500px]" src="image/vrimg.png" alt="">
+        <div class="w-[150px] z-[-920] h-[150px] bg-secondary rounded-full top-20 blur-[100px] -left-[50px] absolute"></div> 
+    </div>
+    <div class="w-32 h-32 bg-[#C800A9] rounded-full absolute top-28 -left-[50px] blur-[100px]"></div>
+        </section>
+        
+
+        <div class="overflow-hidden">
+            <section class=" text-white text-2xl uppercase gap-10 flex p-5 z-[50]">
+        <div class="flex gap-4 items-center">
+            <img class="w-8" src="image/Star 1.png" alt="">
+            <h2 class="text-nowrap">Gaming Spaning</h2>
+        </div>
+        <div class="flex gap-4 items-center">
+            <img class="w-8" src="image/Star 1.png" alt="">
+            <h2 class="text-nowrap">Action-Packed</h2>
+        </div>
+        <div class="flex gap-4 items-center">
+            <img class="w-8" src="image/Star 1.png" alt="">
+            <h2 class="text-nowrap">Mind-Bending</h2>
+        </div>
+        <div class="flex gap-4 items-center">
+            <img class="w-8" src="image/Star 1.png" alt="">
+            <h2 class="text-nowrap">Collection Og Gaming</h2>
+        </div>
+        <div class="flex gap-4 items-center">
+            <img class="w-8" src="image/Star 1.png" alt="">
+            <h2 class="text-nowrap">Gaming</h2>
+        </div>
+        <div class="flex gap-4 items-center">
+            <img class="w-8" src="image/Star 1.png" alt="">
+            <h2 class="text-nowrap">Gaming</h2>
+        </div>
+        </section>
+        </div>
+        
+    <section class="text-5xl justify-center mt-6 text-white font-poppins font-bold text-center uppercase">Welcome to the<br>top<span class="relative bg-[url('image/exp.png')] bg-clip-text text-transparent -transform translate-x-4 bg-cover">games</span></section>
+    <div class="mt-10 flex flex-wrap gap-2 justify-center">
+        <button class="relative">
+                <img class="w-[170px]" src="image/btn-bg.png" alt="">
+                <p class="uppercase absolute text-white font-semibold top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">newest games</p></button>
+
+        <button class="relative">
+                <img class="w-[170px]" src="image/btn-play.png" alt="">
+                <p class="absolute bg-[url('image/btn-bg.png')] bg-cover uppercase bg-clip-text text-transparent font-bold top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">latest games</p></button>
+
+        <button class="relative">
+                <img class="w-[170px]" src="image/btn-play.png" alt="">
+                <p class="absolute bg-[url('image/btn-bg.png')] bg-cover uppercase bg-clip-text text-transparent font-bold top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">fight games</p></button>
+        </button>
+
+         <button class="relative">
+                <img class="w-[170px]" src="image/btn-play.png" alt="">
+                <p class="absolute bg-[url('image/btn-bg.png')] bg-cover uppercase bg-clip-text text-transparent font-bold top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">sport games</p></button>
+        </button>
+    </div>
+    
+
+    <div class="mt-10 grid md:grid-cols-3 grid-cols-1 px-5 py-5 gap-8">
+        <div class="p-4 bg-white/10 rounded-md">
+            <div><img src="image/game-1.png"></div>
+            <h2 class="text-lg mt-5  text-white">Core Philosophis</h2>
+        
+        <div class="flex mt-2 items-center gap-3">
+            <img class="w-10 h-10 rounded-full object-cover object-top" src="image/dude-1.png">
+            <div>
+            <h3 class="text-sm text-white">Cameron Williamson</h3>
+            <p class="text-[12px] text-white">Gillette</p>
+        </div>
+        </div>
+        
+        <div>
+            <button class="relative mt-5 w-full">
+                <img class="w-full h-[50px]" src="image/btn-bg.png">
+                <p class="absolute font-semibold  text-white uppercase top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">live demo</p>
+            </button>
+        </div>
+        </div>
+        <div class="p-4 bg-white/10 rounded-md">
+            <div><img src="image/game-2.png"></div>
+            <h2 class="text-lg mt-5  text-white">Core Bongoboltu</h2>
+        
+        <div class="flex mt-2 items-center gap-3">
+            <img class="w-10 h-10 rounded-full object-cover object-top" src="image/dude-2.png">
+            <div>
+            <h3 class="text-sm text-white">Mujibur Ruhumun</h3>
+            <p class="text-[12px] text-white">Bata and Apex</p>
+        </div>
+        </div>
+        
+        
+        <div>
+            <button class="relative mt-5 w-full">
+                <img class="w-full h-[50px]" src="image/btn-bg.png">
+                <p class="absolute font-semibold  text-white uppercase top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">live demo</p>
+            </button>
+        </div>
+        </div>
+        <div class="p-4 bg-white/10 rounded-md">
+            <div><img src="image/game-3.png"></div>
+            <h2 class="text-lg mt-5  text-white">Core Nouka</h2>
+        
+        <div class="flex mt-2 items-center gap-3">
+            <img class="w-10 h-10 rounded-full object-cover object-top" src="image/dude-3.png">
+            <div>
+            <h3 class="text-sm text-white">Shackasina</h3>
+            <p class="text-[12px] text-white">BAL polaise</p>
+        </div>
+        </div>
+        
+        <div>
+            <button class="relative mt-5 w-full">
+                <img class="w-full h-[50px]" src="image/btn-bg.png">
+                <p class="absolute font-semibold  text-white uppercase top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">live demo</p>
+            </button>
+        </div>
+        </div>
+        <div class="p-4 bg-white/10 rounded-md">
+            <div><img src="image/game-4.png"></div>
+            <h2 class="text-lg mt-5  text-white">Core Kauwa</h2>
+        
+        <div class="flex mt-2 items-center gap-3">
+            <img class="w-10 h-10 rounded-full object-cover object-top" src="image/dude-4.png">
+            <div>
+            <h3 class="text-sm text-white">Kader Kaka</h3>
+            <p class="text-[12px] text-white">Ali Express</p>
+        </div>
+        </div>
+        
+        
+        <div>
+            <button class="relative mt-5 w-full">
+                <img class="w-full h-[50px]" src="image/btn-bg.png">
+                <p class="absolute font-semibold  text-white uppercase top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">live demo</p>
+            </button>
+        </div>
+        </div>
+        <div class="p-4 bg-white/10 rounded-md">
+            <div><img src="image/game-5.png"></div>
+            <h2 class="text-lg mt-5  text-white">Core Ultra</h2>
+        
+        <div class="flex mt-2 items-center gap-3">
+            <img class="w-10 h-10 rounded-full object-cover object-top" src="image/dude-5.png">
+            <div>
+            <h3 class="text-sm text-white">i9 Processor</h3>
+            <p class="text-[12px] text-white">Intel</p>
+        </div>
+        </div>
+        
+        <div>
+            <button class="relative mt-5 w-full">
+                <img class="w-full h-[50px]" src="image/btn-bg.png">
+                <p class="absolute font-semibold  text-white uppercase top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">live demo</p>
+            </button>
+        </div>
+        </div>
+        <div class="p-4 bg-white/10 rounded-md">
+            <div><img src="image/game-6.png"></div>
+            <h2 class="text-lg mt-5  text-white">Core Ryzen</h2>
+        
+        <div class="flex mt-2 items-center gap-3">
+            <img class="w-10 h-10 rounded-full object-cover object-top" src="image/dude-6.png">
+            <div>
+            <h3 class="text-sm text-white">AMD AMD kore shobay</h3>
+            <p class="text-[12px] text-white">Ami Gamer na</p>
+        </div>
+        </div>
+        
+        <div>
+            <button class="relative mt-5 w-full">
+                <img class="w-full h-[50px]" src="image/btn-bg.png">
+                <p class="absolute font-semibold  text-white uppercase top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">live demo</p>
+            </button>
+        </div>
+        </div>
+    </div>
+
+        <div class="overflow-hidden">
+            <section class=" text-white text-2xl uppercase gap-10 flex p-5 z-[50]">
+        <div class="flex gap-4 items-center">
+            <img class="w-8" src="image/Star 1.png" alt="">
+            <h2 class="text-nowrap">Gaming Spaning</h2>
+        </div>
+        <div class="flex gap-4 items-center">
+            <img class="w-8" src="image/Star 1.png" alt="">
+            <h2 class="text-nowrap">Action-Packed</h2>
+        </div>
+        <div class="flex gap-4 items-center">
+            <img class="w-8" src="image/Star 1.png" alt="">
+            <h2 class="text-nowrap">Mind-Bending</h2>
+        </div>
+        <div class="flex gap-4 items-center">
+            <img class="w-8" src="image/Star 1.png" alt="">
+            <h2 class="text-nowrap">Collection Og Gaming</h2>
+        </div>
+        <div class="flex gap-4 items-center">
+            <img class="w-8" src="image/Star 1.png" alt="">
+            <h2 class="text-nowrap">Gaming</h2>
+        </div>
+        <div class="flex gap-4 items-center">
+            <img class="w-8" src="image/Star 1.png" alt="">
+            <h2 class="text-nowrap">Gaming</h2>
+        </div>
+        </section>
+        </div>
+
+       <div class="mt-16 flex flex-col gap-10 md:mx-20 mx-10 md:grid md:grid-cols-2 ">
+        <section class="mt-16 text-white">
+            <div class="p-10 border-[] w-full h-[200px] rounded-lg bg-white/10 mb-30">
+                <div>
+                    <i class="fa-solid text-white fa-star"></i>
+                    <i class="fa-solid text-white fa-star"></i>
+                    <i class="fa-solid text-white fa-star"></i>
+                    <i class="fa-solid text-white fa-star"></i>
+                    <i class="fa-solid text-white fa-star"></i>
+                </div>
+                <p class="mt-4">One of the standout features of this gaming website is its extensive library of game guides and tutorials. It has helped me level up my skills, conquer challenging quests, and discover hidden secrets within games. The guides are comprehensive, easy to follow, and have undoubtedly elevated my gaming performance.</p>
+                
+                
+
+                <div class="w-full h-[2px] mt-5 bg-gradient-to-r from-white/100 to-white/10">
+            
+            <div class="flex justify-between">
+                <div class="flex mt-2 items-center gap-3">
+                    <img class="w-10 h-10 rounded-full object-cover object-top" src="image/dude-1.png"><div>
+                        <h3 class="text-sm">Satrjdyugd</h3>
+                        <p class="text-[12px]">Fins</p>
+                    </div>
+                    <p>Verified</p>
+                </div>
+                </div>
+        </section>
+        <section class="mt-16 text-white">
+            <div class="p-10 border-[] w-full h-[200px] rounded-lg bg-white/10">
+                <div>
+                    <i class="fa-solid text-white fa-star"></i>
+                    <i class="fa-solid text-white fa-star"></i>
+                    <i class="fa-solid text-white fa-star"></i>
+                    <i class="fa-solid text-white fa-star"></i>
+                    <i class="fa-solid text-white fa-star"></i>
+                </div>
+                <p class="mt-4">One of the standout features of this gaming website is its extensive library of game guides and tutorials. It has helped me level up my skills, conquer challenging quests, and discover hidden secrets within games. The guides are comprehensive, easy to follow, and have undoubtedly elevated my gaming performance.</p>
+                
+                
+
+                <div class="w-full h-[2px] mt-5 bg-gradient-to-r from-white/100 to-white/10">
+            </div>
+            <div class="flex justify-between">
+                <div class="flex mt-2 items-center gap-3">
+                    <img class="w-10 h-10 rounded-full object-cover object-top" src="image/dude-2.png"><div>
+                        <h3 class="text-sm">James Cameron</h3>
+                        <p class="text-[12px]">Gill</p>
+                    </div>
+                    <p>Verified</p>
+                </div>
+                </div>
+        </section>
+        
+        <footer class="h-full w-full md:w-fulltranslate-y-10 md:h-full text-white mt-20 bg-right md:bg-left col-span-2 bg-blend-color-dodge bg-purple bg-no-repeat bg-cover bg-[url('image/footer.png')] px-5 pt-32 pb-10">
+        <div class="w-full relative max-w-full -translate-y-5 overflow-hidden">
+            <div class="backdrop-blur-sm blur-[1px] max-h-20 bg-white/10 h-20 flex gap-10 text-lg -translate-y-5 "></div>
+        <section class="p-5 absolute  top-0 z-[50] overflow-hidden text-white flex gap-10 uppercase -translate-y-5 text-2xl">
+        <div class="flex gap-4 items-center">
+            <img class="w-8" src="image/Star 1.png" alt="">
+            <h2 class="text-nowrap">Gaming Spaning</h2>
+        </div>
+        <div class="flex gap-4 items-center">
+            <img class="w-8" src="image/Star 1.png" alt="">
+            <h2 class="text-nowrap">Action-Packed</h2>
+        </div>
+        <div class="flex gap-4 items-center">
+            <img class="w-8" src="image/Star 1.png" alt="">
+            <h2 class="text-nowrap">Mind-Bending</h2>
+        </div>
+        <div class="flex gap-4 items-center">
+            <img class="w-8" src="image/Star 1.png" alt="">
+            <h2 class="text-nowrap">Collection Og Gaming</h2>
+        </div>
+        <div class="flex gap-4 items-center">
+            <img class="w-8" src="image/Star 1.png" alt="">
+            <h2 class="text-nowrap">Gaming</h2>
+        </div>
+        <div class="flex gap-4 items-center">
+            <img class="w-8" src="image/Star 1.png" alt="">
+            <h2 class="text-nowrap">Gaming</h2>
+        </div>
+    </section>
+    <div class="mt-10">
+            <div class="container grid gap-10 grid-cols-1 md:grid-cols-7 mx-auto">
+                <img class="w-[40]" src="image/logo.png" alt="">
+                <p class="text-white w-[250px] mt-6 md:translate-x-[-150px] md:translate-y-[50px]">A well-designed gaming header often incorporates elements such as game
+                    characters,
+                    iconic symbols,
+                    vibrant colors, and dynamic visuals.</p>
+                <div class="md:mt-0 mt-5">
+                    <h2 class="font-semibold uppercase text-lg text-white">Company</h2>
+
+                <ul class="text-white mt-4 leading-10">
+                    <p>Products</p>
+                    <p>Apps and games</p>
+                    <p>Features</p></ul>
+                </div>
+                <div>
+                <h2 class="font-semibold uppercase text-lg text-white">Help</h2>
+
+                <ul class="text-white mt-4 leading-10">
+                    <p>Support</p>
+                    <p>About</p>
+                    <p>Contact Us</p></ul>
+                </div>
+                <div>
+                <h2 class="font-semibold uppercase text-lg text-white">Resources</h2>
+
+                
+                    <ul class="text-white mt-4 leading-10">
+                        <p>Youtube Playlist</p>
+                        <p>How To - Blog</p>
+                        <p>Terms and Conditions</p>
+                    </ul>
+                </div>
+            </div>
+            <div class="md:flex gap-8 mt-10 grid grid-cols-2">
+                <img class="mt-2" src="image\twitch.png">
+                <img class="mt-2" src="image\roblox.png">
+                <img class="mt-2" src="image\asus.png">
+                <img class="mt-2" src="image\canon.png">
+                <img class="mt-2" src="image\microsoft.png">
+                
+            </div>
+            <div class=" mt-10 md:mt-10 grid md:grid-cols-5 grid-cols-2">
+                <img src="image/Social.png">
+                <img class="mt-3" src="image/c.png">
+            </div>
+        </footer>
+</body>
+</html>
